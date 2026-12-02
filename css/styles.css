@@ -1,0 +1,36 @@
+:root {
+    scrollbar-gutter: auto;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(223, 184, 77);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+p {
+    font-size: medium;
+}
+
+.navbar-nav .nav-link.active {
+    color: rgb(255, 123, 0);
+}
+
+main {
+    min-height: 70vh;
+}
+
+.site-footer {
+    padding: 2rem 0;
+}
+
+.card-img-top-2{
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    object-position: center;
+}
+
+.education-container {
+    background-color: rgb(168, 33, 33);
+    color: rgb(228, 185, 137);
+}
